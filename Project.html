@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Advorix Technologies | Corporate Website</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+  <style>
+   
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Poppins', sans-serif;
+    }
+
+    body {
+      background: #f5f7fb;
+      color: #333;
+      line-height: 1.6;
+    }
+
+    a { text-decoration: none; color: inherit; }
+
+  
+    header {
+      background: #ffffff;
+      box-shadow: 0 4px 20px rgba(0,0,0,0.05);
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+    }
+
+    nav {
+      max-width: 1200px;
+      margin: auto;
+      padding: 1rem 2rem;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    nav h1 {
+      color: #1f3c88;
+      font-weight: 700;
+    }
+
+    nav ul {
+      display: flex;
+      list-style: none;
+      gap: 2rem;
+    }
+
+    nav ul li a {
+      font-weight: 500;
+      transition: color 0.3s;
+    }
+
+    nav ul li a:hover {
+      color: #1f3c88;
+    }
+
+   
+    .hero {
+      background: linear-gradient(135deg, #1f3c88, #3a7bd5);
+      color: #fff;
+      padding: 5rem 2rem;
+      text-align: center;
+    }
+
+    .hero h2 {
+      font-size: 3rem;
+      margin-bottom: 1rem;
+    }
+
+    .hero p {
+      font-size: 1.2rem;
+      opacity: 0.95;
+    }
+
+    .hero button {
+      margin-top: 2rem;
+      padding: 0.8rem 2rem;
+      border-radius: 30px;
+      border: none;
+      background: #fff;
+      color: #1f3c88;
+      font-weight: 600;
+      cursor: pointer;
+      transition: transform 0.3s, box-shadow 0.3s;
+    }
+
+    .hero button:hover {
+      transform: translateY(-3px);
+      box-shadow: 0 10px 20px rgba(0,0,0,0.2);
+    }
+
+
+    section {
+      max-width: 1200px;
+      margin: auto;
+      padding: 4rem 2rem;
+    }
+
+    section h2 {
+      color: #1f3c88;
+      margin-bottom: 1.5rem;
+      font-size: 2rem;
+    }
+
+    
+    .cards {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 2rem;
+    }
+
+    .card {
+      background: #fff;
+      padding: 2rem;
+      border-radius: 15px;
+      box-shadow: 0 10px 30px rgba(0,0,0,0.08);
+      transition: transform 0.3s, box-shadow 0.3s;
+    }
+
+    .card:hover {
+      transform: translateY(-8px);
+      box-shadow: 0 20px 40px rgba(0,0,0,0.12);
+    }
+
+
+    form {
+      background: #fff;
+      padding: 2rem;
+      border-radius: 15px;
+      max-width: 500px;
+      box-shadow: 0 10px 30px rgba(0,0,0,0.08);
+      display: grid;
+      gap: 1rem;
+    }
+
+    input, textarea {
+      padding: 0.8rem;
+      border-radius: 8px;
+      border: 1px solid #ccc;
+      font-size: 1rem;
+    }
+
+    button {
+      padding: 0.8rem;
+      border-radius: 30px;
+      border: none;
+      background: #1f3c88;
+      color: #fff;
+      font-size: 1rem;
+      cursor: pointer;
+    }
+
+    button:hover {
+      background: #163172;
+    }
+
+  
+    footer {
+      background: #1f3c88;
+      color: #fff;
+      text-align: center;
+      padding: 1.5rem;
+      margin-top: 3rem;
+    }
+
+   
+    @media (max-width: 768px) {
+      .hero h2 { font-size: 2.2rem; }
+      nav ul { gap: 1rem; }
+    }
+  </style>
+</head>
+<body>
+    <header>
+        <nav>
+            <h1>Advorix Technologies</h1>
+            <ul>
+                <li><a href="#home">Home</a> </li>
+                 <li> <a href="#about">About</a></li>
+                 <li> <a href="#services">Services</a> </li>
+                <li> <a href="#careers">Careers</a> </li>
+                 <li> <a href="#contact">Contact</a> </li>
+            </ul>
+        </nav>
+    </header>
+    <section class="hero" id="home">
+        <h2> We Build Modern Digital Products</h2>
+        <p>Helping business grow with scalable and elegant web solutions</p>
+    </section>
+    <section id="about">
+        <h2>About Us</h2>
+        <p>Advorix Technologies is a technology-driven Company delivering innovative digital solutions for businesses worldwide.</p>
+    </section>
+    <section id="services"></section>
+        <h2>Our Services</h2>
+        <div class="cards">
+             <p>We offer a wide range of services to help your business thrive in the digital world.</p>
+            <div class="card">WEB DEVELOPMENT</div>
+            <div class="card">UI/UX DESIGN</div>
+            <div class="card">SOFTWARE SOLUTIONS</div>
+        </div>
+       
+    </section>
+    <section id="careers"></section>
+        <h2>Careers</h2>
+        <p>Join our team and be part of a dynamic and innovative company.</p>
+    </section>
+    <section id="contact"></section>
+        <h2>Contact Us</h2>
+        <form onsubmit="handleSubmit(event)">
+                <p>Get in touch with us for more information about our services.</p>
+            <input type="text" placeholder="Your Name"required>
+            <input type="email" placeholder="Your Email" required>
+            <textarea rows="4" placeholder="Your Message" required></textarea>
+            <button type="submit">Send Message</button>
+        </form>
+    
+    </section>
+    <footer>
+        <p>@ 2026 Advorix Technologies. All rights reserved.</p>
+    </footer>
+    <script>
+        function handleSubmit(e) {
+            e.preventDefault();
+            alert("Thank you for contacting us! We will get back to you soon.");
+        }
+    </script>
+</body>
+</html>
